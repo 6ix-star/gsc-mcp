@@ -1,0 +1,7 @@
+__pycache__/
+*.egg-info/
+build/
+dist/
+client.json
+token.json
+.venv/

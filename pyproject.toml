@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gsc-mcp"
+version = "1.0.0"
+description = "Google Search Console for Claude and other MCP clients: search analytics, URL inspection, sitemaps. Read-only."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Timur Maisuradze" }]
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.2",
+    "requests>=2.31",
+    "google-auth>=2.20",
+    "google-auth-oauthlib>=1.0",
+]
+keywords = ["mcp", "google-search-console", "seo", "claude", "model-context-protocol"]
+
+[project.urls]
+Homepage = "https://github.com/6ix-star/gsc-mcp"
+Author = "https://sixstaraudio.com"
+
+[project.scripts]
+gsc-mcp = "gsc_mcp:main"
+gsc-mcp-login = "gsc_mcp:login"
+
+[tool.setuptools]
+py-modules = ["gsc_mcp"]
